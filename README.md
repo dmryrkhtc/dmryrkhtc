@@ -27,7 +27,7 @@
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
 ### ⭐ Featured project
-- [java-selenium-ui-automation](https://github.com/dmryrkhtc/java-selenium-ui-automation): login tests on SauceDemo with Java + Selenium
+- [selenium-cucumber-automation](https://github.com/dmryrkhtc/selenium-cucumber-automation): UI test automation for SauceDemo with Java, Selenium and Cucumber (BDD), using Page Object Model
 
 ### 📫 Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hatice-demiryurek)
