@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:6e40c9&height=160&section=header&text=Hatice%20Demiry%C3%BCrek&fontSize=40&fontColor=ffffff&desc=Junior%20QA%20Engineer%20%E2%9C%A6%20Java%20%26%20Selenium&descAlignY=72&animation=twinkling" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:6e40c9&height=160&section=header&text=Hatice%20Demiry%C3%BCrek&fontSize=40&fontColor=ffffff&desc=Junior%20QA%20Engineer%20%E2%9C%A6%20Java%20%2B%20Selenium&descAlignY=72&animation=twinkling" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=C9A7FF&center=true&vCenter=true&width=480&lines=%E2%AD%90+Finding+bugs+before+users+do;%F0%9F%90%B1+Curious+like+a+cat%2C+careful+like+a+tester;%E2%9C%A8+Learning+test+automation+step+by+step" />
 
